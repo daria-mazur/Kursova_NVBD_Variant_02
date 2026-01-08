@@ -1,0 +1,89 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>SSAS_Projects</Database>
+    <Server>LAPTOP-2S1FGDI0\LOCALHOST</Server>
+    <ConnectionString>Data Source=LAPTOP-2S1FGDI0\LOCALHOST;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>Default</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>EhcoSLfyvo6GyTbzKFDK3F/f4Lk=04.01.2026 19:25:4604.01.2026 19:25:46</TimeStamp>
+        <ID>
+          <String>Rooms DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>ER5ALbDZqTt45SaCG5dI6qh9tEo=08.01.2026 23:29:2604.01.2026 19:26:16</TimeStamp>
+        <ID>
+          <String>Rooms DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>+Dr4sJTJbrArIhEoV2eOgV72JwI=04.01.2026 19:44:5304.01.2026 19:31:53</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>jM7LaWU7AAdTN5vhNKMBfNUu7vw=04.01.2026 21:40:3204.01.2026 19:46:11</TimeStamp>
+        <ID>
+          <String>Dim Tenant</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>WoDOynv9GeIJqZp037c3fFldwQQ=08.01.2026 14:34:2304.01.2026 19:46:42</TimeStamp>
+        <ID>
+          <String>Dim Room</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>6qrrCtCzIwEPi2rtalXjG21oTvE=04.01.2026 19:47:4904.01.2026 19:47:49</TimeStamp>
+        <ID>
+          <String>Dim Pact</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>rNkp/EE4kH6V7tZMOulx7NfGj2w=04.01.2026 19:48:1804.01.2026 19:48:18</TimeStamp>
+        <ID>
+          <String>Dim Operation Type</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>mbfKX9XYa7huxnc3OrWZtPcU9/E=08.01.2026 15:08:1904.01.2026 19:49:02wdH6QTZtvr6GlhDElKYfmkIca/c=04.01.2026 22:04:4104.01.2026 19:49:02</TimeStamp>
+        <ID>
+          <String>Rooms DWH</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>FXuNrk6HegF/zVY6RHnkUW3EsZA=04.01.2026 19:24:2404.01.2026 19:24:24</TimeStamp>
+      <ID>
+        <String>SSAS_Projects</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2026-01-08T21:29:30.786667Z</LastDeployed>
+</DeploymentSnapshot>

@@ -1,0 +1,234 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="6e97c8fc-68c7-4374-be86-e6886d60a390" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Room</ID>
+  <Name>Dim Room</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="3" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1948" scrolltop="-6647" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7493" y="15727" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Room" left="-382" top="-21" logicalid="2" controlid="1" masterid="0" hint1="0" hint2="0" width="3112" height="3027" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000280c0000d30b0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Room" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1948</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-6647</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-382</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-21</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="def84768-3277-45f0-99b2-ab525b65f119">
+    <DataSourceViewID>Rooms DWH</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="e5ecf154-96c8-4bce-b335-8d944c45da95">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="797e6c46-4ac1-44e9-9ec7-d6d23a8c5b67">
+      <ID>Room Key</ID>
+      <Name>Room Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0bca8018-5285-4cd8-95c1-f87339ddc3c8">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f86ed4e4-b617-44ad-affa-3b5b0f027bba">
+            <TableID>dbo_Dim_Room</TableID>
+            <ColumnID>RoomKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <NameColumn dwd:design-time-name="9c734313-053b-414b-a6ba-1fd04b2d8e4a">
+        <DataType>WChar</DataType>
+        <DataSize>73</DataSize>
+        <Source xsi:type="ColumnBinding" dwd:design-time-name="9bdd4e1b-04dd-46e5-8d15-b16327f6ebe3">
+          <TableID>dbo_Dim_Room</TableID>
+          <ColumnID>FullRoomName</ColumnID>
+        </Source>
+      </NameColumn>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="152a7100-cc82-4f63-9508-31c6cedefda3">
+          <AttributeID>Room Number</AttributeID>
+          <Name>Room Number</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="07b56c2b-ce80-408b-9447-36071430b70b">
+          <AttributeID>Type Name</AttributeID>
+          <Name>Type Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="6aea78fb-e5bb-4962-9299-7a2f02e4d86f">
+          <AttributeID>Area</AttributeID>
+          <Name>Area</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="04cfa470-47b6-46ff-9ad4-39711e40e000">
+          <AttributeID>Full Room Name</AttributeID>
+          <Name>Full Room Name</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="82f8c828-6535-4ea3-a470-7f26306fda26">
+          <AttributeID>Full Room Name And Key</AttributeID>
+          <Name>Full Room Name And Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ae436bb7-c183-4110-bea0-b3f0d91ff414">
+      <ID>Room Number</ID>
+      <Name>Room Number</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9eea2c8a-ac38-4878-ae26-7d586c38d508">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="2f877c96-6505-413d-82f0-368bccbc0f3e">
+            <TableID>dbo_Dim_Room</TableID>
+            <ColumnID>RoomNumber</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="1d9084c8-0d64-431c-92e6-c35bbe20e4d7">
+      <ID>Type Name</ID>
+      <Name>Type Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="7f8e9c07-3c3b-4dd5-b3c8-95afae3dbcf8">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cede68b1-e6c2-4236-bdd7-1d4e22a1b813">
+            <TableID>dbo_Dim_Room</TableID>
+            <ColumnID>TypeName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="facfa392-c80a-4c3e-8f2b-ad451ad96ae8">
+      <ID>Area</ID>
+      <Name>Area</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9f23da55-e5b6-45b5-9f1d-7f5e215e2911">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7dd134e1-2c40-4614-b8a5-0decf0009d2a">
+            <TableID>dbo_Dim_Room</TableID>
+            <ColumnID>Area</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0f16a6cd-9e71-45c2-ad8b-12c1676fcdf8">
+      <ID>Full Room Name</ID>
+      <Name>Full Room Name</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="43a9e781-518c-40aa-b9cc-a04f7dd94f69">
+          <DataType>WChar</DataType>
+          <DataSize>73</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ed587c1e-4900-4005-b653-e57a5703fb14">
+            <TableID>dbo_Dim_Room</TableID>
+            <ColumnID>FullRoomName</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5f03f19c-d41b-4815-80f6-ab9d3c6a5955">
+      <ID>Full Room Name And Key</ID>
+      <Name>Full Room Name And Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="07d74af9-cb2e-40fa-8687-6cb92d989206">
+          <DataType>WChar</DataType>
+          <DataSize>89</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="dd84032e-c37d-4a7f-8b88-c4cb6634d556">
+            <TableID>dbo_Dim_Room</TableID>
+            <ColumnID>FullRoomNameAndKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="9b118464-81a2-47e8-9b41-be2474e8e72a">
+      <ID>Hierarchy</ID>
+      <Name>Hierarchy</Name>
+      <Levels>
+        <Level dwd:design-time-name="3d24a8db-dba7-46da-b684-b503c2bfdcc0">
+          <ID>Type Name</ID>
+          <Name>Type Name</Name>
+          <SourceAttributeID>Type Name</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="879bc68d-397f-4633-8580-9ba983afe66b">
+          <ID>Full Room Name</ID>
+          <Name>Full Room Name</Name>
+          <SourceAttributeID>Full Room Name</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="dd21cd26-6e64-4386-ae65-fe0d7ed73722">
+          <ID>Full Room Name And Key</ID>
+          <Name>Full Room Name And Key</Name>
+          <SourceAttributeID>Full Room Name And Key</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

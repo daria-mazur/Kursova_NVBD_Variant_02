@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="LAPTOP-2S1FGDI0_LOCALHOST.RoomsDWH.sa"
+  DTS:DTSID="{EC22DB72-9ACE-4726-A26B-98D63160D2EC}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=LAPTOP-2S1FGDI0\LOCALHOST;User ID=sa;Initial Catalog=RoomsDWH;Provider=SQLOLEDB.1;Persist Security Info=True;Application Name=SSIS-SSIS_Projects-{EC22DB72-9ACE-4726-A26B-98D63160D2EC}LAPTOP-2S1FGDI0\LOCALHOST.RoomsDWH.sa;Auto Translate=False;">
+      <DTS:Password
+        DTS:Name="Password"
+        Sensitive="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA3ERTfJ34GEm4RC4eWUPZbwAAAAACAAAAAAAQZgAAAAEAACAAAAB+3+kCwAY2dxsaxh0S8E/iRhYtbGBCmoPVZxGdiHiVfwAAAAAOgAAAAAIAACAAAABM4bFraf49lZITWaCX+kPamKmJqVHk7WLHCNk7Gdni4HAAAACz3H6l39ElesFBUfc58HxsbdxQZsErv/7dkYuq0EpZvoIXVSR1q9Nx4Bmi/KWqpRtpTopicvHvMW+rl9rp5eBZ5erzbs6qrhj3UE51Hr+FJ+tBFcmP9VkP1jm5ODSLoJguBHv6FQWWbkmao5+9MSG2QAAAAOH7WyEtOad/kH67jKyMT9otihvcEm3suF4BvCNZz4Zmiffablrz2Pu7dMDppuTZdJ9QpPjk53C97FjNAfYxP78=</DTS:Password>
+    </DTS:ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
